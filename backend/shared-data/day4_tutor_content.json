@@ -1,0 +1,20 @@
+[
+  {
+    "id": "variables",
+    "title": "Variables",
+    "summary": "Variables are like labeled boxes where you can store information. They allow you to save data, like numbers or text, and use it later in your program. For example, you could have a variable named 'score' to keep track of points in a game.",
+    "sample_question": "In your own words, what is a variable and why would you use one?"
+  },
+  {
+    "id": "loops",
+    "title": "Loops",
+    "summary": "Loops allow you to repeat a block of code multiple times without rewriting it. This is useful for tasks like processing a list of items or counting numbers. The two most common types are 'for loops', which run a specific number of times, and 'while loops', which run as long as a condition is true.",
+    "sample_question": "Can you explain the difference between a for loop and a while loop?"
+  },
+  {
+    "id": "functions",
+    "title": "Functions",
+    "summary": "Functions are reusable blocks of code that perform a specific task. You define them once and can call them whenever you need that task done. They help keep your code organized and avoid repetition. Think of them as mini-programs within your program.",
+    "sample_question": "Why are functions important for keeping code clean and organized?"
+  }
+]

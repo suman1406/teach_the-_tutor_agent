@@ -1,3 +1,25 @@
+# Teach the Tutor Voice Agent
+
+Voice learning agent with concept switching, tutor modes and JSON lesson content.
+
+## Implementation
+
+TutorMode and TeachTheTutor manage modes and instruction state; TutorTools switch concepts and learning modes; backend/shared-data contains the lesson content.
+
+**Stack:** Python, LiveKit Agents, Next.js frontend and voice services configured through the challenge starter. See [backend setup](backend/README.md) and [frontend setup](frontend/README.md).
+
+## Configuration
+
+Use the backend and frontend .env.example files. Backend variables: LIVEKIT_URL, LIVEKIT_API_KEY, LIVEKIT_API_SECRET, GOOGLE_API_KEY, MURF_API_KEY, DEEPGRAM_API_KEY. Keep credentials out of version control. Original instructions below detail prerequisites and startup commands.
+
+## Scope and limitations
+
+Limited to supplied learning content; verify generated explanations independently.
+
+## Starter attribution and original setup
+
+Based on the [Murf AI 10 Days of Voice Agents starter](https://github.com/murf-ai/ten-days-of-voice-agents-2025). Original challenge instructions retained below.
+
 # AI Voice Agents Challenge - Starter Repository
 
 Welcome to the **AI Voice Agents Challenge** by [murf.ai](https://murf.ai)!
